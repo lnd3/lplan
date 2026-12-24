@@ -7,7 +7,7 @@ priority_drivers:
   - strategic_edge
   - team_engagement
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-12-24
 description: Enable coordination of plans across multiple repositories with upstream/downstream dependencies and shared master plans.
 depends:
   - P001
@@ -67,5 +67,6 @@ Large organizations run multiple repositories that need coordinated planning. Th
 
 ## Log
 
+2026-12-24 — D011 (Multi-project work) written at the user's request, from the practice of a hub (superplan) seeding and steering a dozen repos with plain files. It is the working, tool-free version of this project's goal; the tooling scope above (repo:ID references, aggregated views, sync) stays planned, not built.
 2026-08-30 — D005 (Template File Family Scaling) landed filed under this project, but its actual scope (a local file-organization convention for template-instantiated files) doesn't match P008's Goal/Scope (cross-repo coordination) at all — likely filed here simply because P008 was the only PLANNING project available at the time. Left as-is rather than moved, since a dedicated project wasn't warranted for one design+action; flagged here for whoever picks up real cross-repo work next, so it's not mistaken for part of this project's actual scope.
 2026-08-24 — Project planning phase. Architecture discussion with team.

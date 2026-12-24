@@ -113,6 +113,14 @@ For an agent whose real task is in a *different* repo, but who touches lplan its
 
 When lplan itself changes (new entity types, fields, validation rules), document breaking vs. non-breaking in CHANGELOG.md, add a migration guide if breaking, and update WORKFLOW.md if procedures changed. Full checklist, versioning strategy (semver), templates for announcements/migration guides, and the **consumer repo structural alignment check** (what to audit in your `plan/*.md` files after a template update): [`WORKFLOW_DETAILS.md` § Framework Updates](WORKFLOW_DETAILS.md#framework-updates-lplan-evolution).
 
+**On the consuming side:** a new lplan isn't read just because it's installed. After updating it, read lplan's `plan/CHANGELOG.md` since your last update and carry any policy change into your own repo (its CLAUDE.md, FOCUS.md, `plan/WORKFLOW.md`) in the same session, so the next session works by it.
+
+---
+
+## Several Projects Together
+
+Running more than one lplan project at once (a hub repo that seeds new projects and steers them with plain files, each project owning its own plan): [`MULTI_PROJECT.md`](MULTI_PROJECT.md). It covers seeding, steering files, answers through the hub's inbox, handover, and the session rules every project's CLAUDE.md should carry (check steering at session start, update the plan during the work, keep `## Parked`).
+
 ---
 
 ## Summary

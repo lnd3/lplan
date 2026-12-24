@@ -1,6 +1,6 @@
 # Documentation Index
 
-Navigation for lplan's documentation. Planning workflow lives in [`WORKFLOW.md`](WORKFLOW.md) (+ [`WORKFLOW_DETAILS.md`](WORKFLOW_DETAILS.md)) — this index is for the tool docs below it.
+Navigation for lplan's documentation. Planning workflow lives in [`WORKFLOW.md`](WORKFLOW.md) (+ [`WORKFLOW_DETAILS.md`](WORKFLOW_DETAILS.md)); several projects together (hub, seeding, steering) in [`MULTI_PROJECT.md`](MULTI_PROJECT.md) — this index is for the tool docs below it.
 
 | Doc | Use it for |
 |---|---|

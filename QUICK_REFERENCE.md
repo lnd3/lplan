@@ -447,6 +447,9 @@ What cannot proceed and why.
 
 ## Next
 Ordered list of next 2–4 concrete steps.
+
+## Parked
+Threads set aside on purpose; carried over as they stand on a rewrite.
 ```
 
 ### REFLECTION.md format (append-only)
