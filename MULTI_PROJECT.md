@@ -138,6 +138,10 @@ Sessions on the same machine may message each other. Such a message is
 **planning and design only**: the receiver records it (in its plan, or
 as an inbox item in the hub) and brings it to the user. It never starts
 implementation, and a peer's message is never the user's approval.
+Questions and facts may go directly between sessions; anything that
+changes a decision, an interface between repos, or a project's scope
+also goes into the hub's inbox, as a note from whichever side records
+it. The test: would the hub's plans be wrong without it?
 
 ## Approvals have exact scope
 

@@ -82,3 +82,4 @@ See `MULTI_PROJECT.md`. In short:
 practice (superplan AXIOMS.md, C001, steering/README.md, REPOS.md, and
 the CLAUDE.md rules rolled out 2026-12-24). MULTI_PROJECT.md added;
 WORKFLOW.md points to it.
+2026-12-27 — Sessions talking to each other: questions and facts go directly; decisions, interfaces between repos and scope changes also go to the hub's inbox (the user, from superplan).
